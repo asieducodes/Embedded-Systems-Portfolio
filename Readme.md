@@ -25,7 +25,7 @@
 
 | | |
 |:---|:---|
-| **Name** | Seth Anum Asiedu |
+| **Name** | Asiedu Seth Osei |
 | **Program** | BSc Computer Engineering — KNUST, Year 3 |
 | **GitHub** | [@asieducodes](https://github.com/asieducodes) |
 | **Domains** | Embedded Systems · Digital System Design · Backend · Data Engineering |
